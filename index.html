@@ -112,7 +112,7 @@
     <div class="min-h-screen flex flex-col justify-between bg-[#0B0F17] text-[#F2F5FA]">
       <header class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-5 flex items-center justify-between gap-4 border-b border-white/[0.06]">
         <a href="#top" class="flex items-center gap-2.5">
-          <img src="./logo.png" alt="Swara Logo" class="w-8 h-8 rounded-lg object-contain bg-white" />
+          <img src="./logo.png" alt="Swara Logo" class="w-8 h-8 object-contain" />
           <span class="font-semibold tracking-tight text-base sm:text-lg text-[#F2F1E8]">Swara</span>
         </a>
         <nav class="flex items-center gap-5 sm:gap-6 text-xs sm:text-sm text-white/70">
@@ -737,7 +737,7 @@
 
             h('header', { key: 'nav', className: 'max-w-6xl w-full mx-auto px-4 sm:px-6 py-5 flex items-center justify-between gap-4 border-b border-white/[0.06]' }, [
               h('a', { href: '#top', onClick: (e) => scrollToSection(e, '#top'), className: 'flex items-center gap-2.5' }, [
-                h('img', { src: './logo.png', alt: 'Swara Logo', className: 'w-8 h-8 rounded-lg object-contain bg-white' }),
+                h('img', { src: './logo.png', alt: 'Swara Logo', className: 'w-8 h-8 object-contain' }),
                 h('span', { className: 'font-semibold tracking-tight text-base sm:text-lg text-[#F2F1E8]' }, 'Swara'),
               ]),
               h('nav', { className: 'flex items-center gap-5 sm:gap-6 text-xs sm:text-sm text-white/70' }, [
