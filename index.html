@@ -17,25 +17,69 @@
   <meta property="og:description" content="Download Swara APK — Kotlin & Jetpack Compose music player for Android with Media3, local lossless playback, equalizer, synced lyrics, and offline downloads." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://swaramusic.github.io/" />
+  <meta property="og:image" content="https://swaramusic.github.io/logo.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Swara — Open-Source Android Music Player" />
   <meta name="twitter:description" content="Open-source Android music player built with Kotlin, Jetpack Compose, and Media3." />
+  <meta name="twitter:image" content="https://swaramusic.github.io/logo.png" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Swara",
-      "operatingSystem": "Android",
-      "applicationCategory": "MusicApplication",
-      "description": "Open-source Android music player built with Kotlin and Jetpack Compose.",
-      "url": "https://swaramusic.github.io/",
-      "downloadUrl": "https://github.com/swaramusic/Swara/releases/latest",
-      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Swara",
+          "operatingSystem": "Android 8.0+",
+          "applicationCategory": "MusicApplication",
+          "description": "Open-source Android music player built with Kotlin, Jetpack Compose, and Android Media3. Supports YouTube Music, JioSaavn, WebDAV, local FLAC/ALAC/WAV/DSD/MP3 playback, synced lyrics, 5-band equalizer, offline downloads, and Android Auto.",
+          "url": "https://swaramusic.github.io/",
+          "downloadUrl": "https://github.com/swaramusic/Swara/releases/latest",
+          "codeRepository": "https://github.com/swaramusic/Swara",
+          "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I install Swara on Android?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tap Download APK, open the downloaded .apk file on Android 8.0+, allow Install from this source if prompted, and if Play Protect shows an unknown-app notice, tap More details and Install anyway."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Swara safe to install?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Swara is open source under GPL-3.0 with no ads, no analytics trackers, and HTTPS-only network rules. All source code is public on GitHub."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I import playlists from other platforms?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Open Library then Import, paste a public YouTube Music, Spotify, Deezer, or Apple Music playlist link, or pick a local .m3u or .csv file."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I update to the latest version?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Swara checks for new GitHub releases on startup, or you can open Settings, About Swara, and tap Check for updates."
+              }
+            }
+          ]
+        }
+      ]
     }
   </script>
   <script src="https://cdn.tailwindcss.com"></script>
@@ -64,7 +108,68 @@
   </style>
 </head>
 <body class="bg-[#0B0F17] text-[#F2F5FA] antialiased selection:bg-[#2563EB] selection:text-white overflow-x-hidden">
-  <div id="root"></div>
+  <div id="root">
+    <div class="min-h-screen flex flex-col justify-between bg-[#0B0F17] text-[#F2F5FA]">
+      <header class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-5 flex items-center justify-between gap-4 border-b border-white/[0.06]">
+        <a href="#top" class="flex items-center gap-2.5">
+          <img src="./logo.png" alt="Swara Logo" class="w-8 h-8 rounded-lg object-contain bg-white" />
+          <span class="font-semibold tracking-tight text-base sm:text-lg text-[#F2F1E8]">Swara</span>
+        </a>
+        <nav class="flex items-center gap-5 sm:gap-6 text-xs sm:text-sm text-white/70">
+          <a href="#features" class="hidden sm:inline">Capabilities</a>
+          <a href="#more-features" class="hidden sm:inline">Details</a>
+          <a href="#faq" class="hidden sm:inline">FAQ</a>
+          <a href="https://github.com/swaramusic/Swara" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </header>
+      <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-12 space-y-6">
+        <p class="text-xs text-white/80">Android Media3 • GPL-3.0 • No Ads</p>
+        <h1 class="text-3xl sm:text-5xl font-semibold tracking-tight leading-[1.12] text-[#F2F1E8]">Android music player built in Kotlin &amp; Jetpack Compose.</h1>
+        <p class="text-white/75 text-sm sm:text-base max-w-xl leading-relaxed">Stream YouTube Music and JioSaavn, or play local FLAC, DSD, and WebDAV audio with synced lyrics, a 5-band equalizer, offline downloads, and Android Auto.</p>
+        <a href="https://github.com/swaramusic/Swara/releases/latest" target="_blank" rel="noopener noreferrer" class="inline-block px-6 py-3 rounded-xl bg-[#2563EB] font-medium text-sm text-white">Download APK</a>
+      </main>
+      <section id="features" class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-12 space-y-6">
+        <h2 class="text-2xl sm:text-3xl font-semibold text-[#F2F1E8]">Primary Capabilities</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+          <article class="p-7 rounded-2xl bg-[#131D31] border border-white/[0.08] space-y-2">
+            <h3 class="font-semibold text-lg text-[#F2F1E8]">Multi-Source Streaming &amp; Local Lossless Playback</h3>
+            <p class="text-sm text-white/70">Play local FLAC, ALAC, WAV, DSD, and MP3 files, connect a WebDAV server or optional addon URL, stream JioSaavn, or fall back to YouTube Music via Android Media3 with USB DAC output.</p>
+          </article>
+          <article class="p-7 rounded-2xl bg-[#131D31] border border-white/[0.08] space-y-2">
+            <h3 class="font-semibold text-lg text-[#F2F1E8]">Audio / Video Switch &amp; Built-In Equalizer</h3>
+            <p class="text-sm text-white/70">Switch between audio-only playback and Music Video mode with SponsorBlock skip. Includes a 5-band Equalizer, Bass Boost, Reverb, Speed/Pitch control, Crossfade (0–10s), Skip Silence, and Loudness Normalization.</p>
+          </article>
+          <article class="p-7 rounded-2xl bg-[#131D31] border border-white/[0.08] space-y-2">
+            <h3 class="font-semibold text-lg text-[#F2F1E8]">Synced Lyrics, Offline Folders &amp; Android Auto</h3>
+            <p class="text-sm text-white/70">View time-synced lyrics with romanization and translation, download tracks to a custom SAF folder for offline playback, and control playback from Android Auto or Bluetooth AVRCP.</p>
+          </article>
+        </div>
+      </section>
+      <section id="more-features" class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-12 space-y-4">
+        <h2 class="text-2xl sm:text-3xl font-semibold text-[#F2F1E8]">Additional Features</h2>
+        <ul class="space-y-3 text-sm text-white/70">
+          <li><strong>Home Screen Widgets:</strong> Glass, Clear, Dark, Light, Turntable, Playlists, and Identify widgets.</li>
+          <li><strong>Playlist Import &amp; Backup:</strong> Import from YouTube Music, Spotify, Deezer, Apple Music, or .m3u / .csv files, plus SQLite and JSON backup/restore.</li>
+          <li><strong>Listen Together &amp; Scrobbling:</strong> 6-digit synchronized listening rooms and ListenBrainz / Last.fm scrobbling.</li>
+          <li><strong>Open Source &amp; Privacy:</strong> GPL-3.0, no ads, no analytics trackers, in-app GitHub release updater, and swara:// deep links.</li>
+        </ul>
+      </section>
+      <section id="faq" class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-12 space-y-4">
+        <h2 class="text-2xl sm:text-3xl font-semibold text-[#F2F1E8]">Quick Guide &amp; FAQ</h2>
+        <dl class="space-y-3 text-sm text-white/70">
+          <dt class="font-semibold text-[#93C5FD]">How do I install Swara on Android?</dt>
+          <dd>Tap Download APK above, open the downloaded .apk file on Android 8.0+, allow Install from this source if prompted, and if Play Protect shows an unknown-app notice, tap More details and Install anyway.</dd>
+          <dt class="font-semibold text-[#93C5FD]">Is Swara safe to install?</dt>
+          <dd>Yes. Swara is open source (GPL-3.0) with no ads, no analytics trackers, and HTTPS-only network rules.</dd>
+          <dt class="font-semibold text-[#93C5FD]">How do I import playlists from other platforms?</dt>
+          <dd>Open Library, Import, paste a public YouTube Music, Spotify, Deezer, or Apple Music playlist link, or pick a local .m3u / .csv file.</dd>
+          <dt class="font-semibold text-[#93C5FD]">How do I update to the latest version?</dt>
+          <dd>Swara checks for new GitHub releases on startup, or tap Settings, About Swara, Check for updates.</dd>
+        </dl>
+      </section>
+      <footer class="text-center px-4 py-6 text-xs text-white/45">swaramusic/Swara • Open Source under GPL-3.0</footer>
+    </div>
+  </div>
 
   <script type="module">
     import React, { useEffect, useRef, useState } from 'react';
