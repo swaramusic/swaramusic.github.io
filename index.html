@@ -1,24 +1,24 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="no-referrer" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://esm.sh https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://api.github.com https://script.google.com https://script.googleusercontent.com; font-src 'self' data:;" />
-  <title>Swara â€” Open-Source Android Music Player (APK Download)</title>
-  <meta name="description" content="Download Swara APK â€” an open-source Android music player built with Kotlin and Jetpack Compose. Supports YouTube Music, JioSaavn, WebDAV, local FLAC/DSD playback, synced lyrics, and Android Auto." />
+  <title>Swara — Open-Source Android Music Player (APK Download)</title>
+  <meta name="description" content="Download Swara APK — an open-source Android music player built with Kotlin and Jetpack Compose. Supports YouTube Music, JioSaavn, WebDAV, local FLAC/DSD playback, synced lyrics, and Android Auto." />
   <meta name="keywords" content="Swara, Swara music player, Swara APK, Android music player, open source music player, Kotlin music app, Jetpack Compose music player" />
   <meta name="robots" content="index, follow" />
   <meta name="google-site-verification" content="dQiQZmzoUKUAJIWSq8i2Fifw4iW7aleBMItS7YEQwR8" />
   <link rel="canonical" href="https://swaramusic.github.io/" />
   <link rel="icon" type="image/png" href="./logo.png" />
   <link rel="apple-touch-icon" href="./logo.png" />
-  <meta property="og:title" content="Swara â€” Open-Source Android Music Player" />
-  <meta property="og:description" content="Download Swara APK â€” Kotlin & Jetpack Compose music player for Android with Media3, local lossless playback, equalizer, synced lyrics, and offline downloads." />
+  <meta property="og:title" content="Swara — Open-Source Android Music Player" />
+  <meta property="og:description" content="Download Swara APK — Kotlin & Jetpack Compose music player for Android with Media3, local lossless playback, equalizer, synced lyrics, and offline downloads." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://swaramusic.github.io/" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Swara â€” Open-Source Android Music Player" />
+  <meta name="twitter:title" content="Swara — Open-Source Android Music Player" />
   <meta name="twitter:description" content="Open-source Android music player built with Kotlin, Jetpack Compose, and Media3." />
   <script type="application/ld+json">
     {
@@ -406,7 +406,7 @@
       {
         tag: 'Playback & DSP',
         title: 'Audio / Video Switch & Built-In Equalizer',
-        summary: 'Switch between audio-only playback and Music Video mode with SponsorBlock skip. Includes a 5-band Equalizer, Bass Boost, Reverb, Speed/Pitch control, Crossfade (0â€“10s), Skip Silence, and Loudness Normalization.',
+        summary: 'Switch between audio-only playback and Music Video mode with SponsorBlock skip. Includes a 5-band Equalizer, Bass Boost, Reverb, Speed/Pitch control, Crossfade (0–10s), Skip Silence, and Loudness Normalization.',
       },
       {
         tag: 'Lyrics & Mobility',
@@ -649,7 +649,7 @@
               h('div', { className: 'space-y-5 text-center md:text-left order-2 md:order-1' }, [
                 h('div', { className: 'hero-stagger inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-[#131D31]/90 border border-white/[0.08] text-xs text-white/80' }, [
                   h(LottieEqualizer, { className: 'w-6 h-5 shrink-0' }),
-                  h('span', null, 'Android Media3 â€¢ ', h('span', { ref: rnLicenseRef }, 'GPL-3.0'), ' â€¢ No Ads'),
+                  h('span', null, 'Android Media3 • ', h('span', { ref: rnLicenseRef }, 'GPL-3.0'), ' • No Ads'),
                 ]),
                 h('h1', { className: 'hero-stagger text-3xl sm:text-5xl font-semibold tracking-tight leading-[1.12] text-[#F2F1E8]' }, [
                   'Android music player built in ',
@@ -730,10 +730,10 @@
               description: 'Installation steps, playlist import sources, and update behavior.',
             },
               h('div', { className: 'space-y-3' }, [
-                ['How do I install Swara on Android?', 'Tap Download APK above, open the downloaded .apk file on Android 8.0+, allow "Install from this source" if prompted, and if Play Protect shows a scan/unknown-app notice, tap "More details â†’ Install anyway".'],
+                ['How do I install Swara on Android?', 'Tap Download APK above, open the downloaded .apk file on Android 8.0+, allow "Install from this source" if prompted, and if Play Protect shows a scan/unknown-app notice, tap "More details → Install anyway".'],
                 ['Is Swara safe to install?', 'Yes. Swara is open source (GPL-3.0) with no ads, no analytics trackers, and HTTPS-only network rules. All source code is public on GitHub.'],
-                ['How do I import playlists from other platforms?', 'Open Library â†’ Import, paste a public YouTube Music, Spotify, Deezer, or Apple Music playlist link, or pick a local .m3u / .csv file.'],
-                ['How do I update to the latest version?', 'Swara checks for new GitHub releases on startup, or you can tap Settings â†’ About Swara â†’ Check for updates.'],
+                ['How do I import playlists from other platforms?', 'Open Library → Import, paste a public YouTube Music, Spotify, Deezer, or Apple Music playlist link, or pick a local .m3u / .csv file.'],
+                ['How do I update to the latest version?', 'Swara checks for new GitHub releases on startup, or you can tap Settings → About Swara → Check for updates.'],
               ].map(([q, a], idx) => {
                 const isOpen = openFaq === idx;
                 return h('div', { key: q, className: 'faq-item rounded-2xl bg-white/[0.03] border border-white/10 overflow-hidden' }, [
@@ -747,7 +747,7 @@
                       animate: { rotate: isOpen ? 180 : 0 },
                       transition: { duration: 0.2 },
                       className: 'text-white/60 text-base leading-none shrink-0',
-                    }, isOpen ? 'âˆ’' : '+'),
+                    }, isOpen ? '−' : '+'),
                   ]),
                   h(AnimatePresence, { initial: false },
                     isOpen && h(motion.div, {
@@ -799,7 +799,7 @@
               ])
             ),
 
-            h('footer', { key: 'foot', className: 'text-center px-4 py-6 text-xs text-white/45' }, 'swaramusic/Swara â€¢ Open Source under GPL-3.0'),
+            h('footer', { key: 'foot', className: 'text-center px-4 py-6 text-xs text-white/45' }, 'swaramusic/Swara • Open Source under GPL-3.0'),
 
             h(AnimatePresence, null,
               showSupport &&
@@ -827,7 +827,7 @@
                     selectedSupporter
                       ? [
                           h('div', { key: 'hdr', className: 'flex items-center justify-between gap-2' }, [
-                            h('button', { type: 'button', onClick: () => setSelectedSupporter(null), className: 'text-xs text-[#93C5FD] hover:text-white cursor-pointer' }, 'â† Back'),
+                            h('button', { type: 'button', onClick: () => setSelectedSupporter(null), className: 'text-xs text-[#93C5FD] hover:text-white cursor-pointer' }, '← Back'),
                             h('h2', { className: 'font-bold text-base text-white truncate' }, `Support ${selectedSupporter.name}`),
                             h('span', { className: 'w-10' }),
                           ]),
@@ -843,7 +843,7 @@
                               h('h2', { className: 'font-bold text-lg text-white' }, 'Support Team'),
                               h('p', { className: 'text-xs text-white/55' }, 'Select a developer or collaborator to support'),
                             ]),
-                            h('button', { type: 'button', onClick: () => setShowSupport(false), className: 'w-8 h-8 rounded-full bg-white/5 hover:bg-white/15 flex items-center justify-center text-white/60 hover:text-white cursor-pointer transition' }, 'âœ•'),
+                            h('button', { type: 'button', onClick: () => setShowSupport(false), className: 'w-8 h-8 rounded-full bg-white/5 hover:bg-white/15 flex items-center justify-center text-white/60 hover:text-white cursor-pointer transition' }, '✕'),
                           ]),
                           h('div', { key: 'list', className: 'space-y-2.5' }, CONTRIBUTORS.map((person) =>
                             h('div', {
@@ -898,7 +898,7 @@
                           type: 'button',
                           onClick: () => setShowSuggestions(false),
                           className: 'w-8 h-8 rounded-full bg-white/5 hover:bg-white/15 flex items-center justify-center text-white/60 hover:text-white cursor-pointer transition',
-                        }, 'âœ•'),
+                        }, '✕'),
                       ]),
 
                       h('div', { className: 'space-y-1.5' }, [
