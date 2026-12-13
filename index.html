@@ -568,13 +568,19 @@
                 hasDirectApk: Boolean(apk?.browser_download_url),
               });
             }
-            const deskRel = list.find((d) => (d.assets || []).some((a) => a.name && (a.name.endsWith('.exe') || a.name.endsWith('.msi'))));
-            if (deskRel) {
-              const exe = (deskRel.assets || []).find((a) => a.name && a.name.endsWith('.exe'));
-              const msi = (deskRel.assets || []).find((a) => a.name && a.name.endsWith('.msi'));
+          })
+          .catch(() => {});
+
+        fetch('https://api.github.com/repos/swaramusic/Swara-Desktop/releases/latest')
+          .then((r) => (r.ok ? r.json() : null))
+          .then((deskRel) => {
+            if (!deskRel) return;
+            const exe = (deskRel.assets || []).find((a) => a.name && a.name.endsWith('.exe'));
+            const msi = (deskRel.assets || []).find((a) => a.name && a.name.endsWith('.msi'));
+            if (exe || msi) {
               setDesktopRelease({
-                tag: deskRel.tag_name || 'desktop-v1.0.0',
-                exeUrl: exe?.browser_download_url || deskRel.html_url || RELEASES_URL,
+                tag: deskRel.tag_name || 'v1.0.1',
+                exeUrl: exe?.browser_download_url || deskRel.html_url || 'https://github.com/swaramusic/Swara-Desktop/releases',
                 msiUrl: msi?.browser_download_url || '',
                 label: `Download Desktop (${deskRel.tag_name || 'Latest'})`,
                 hasDirectExe: Boolean(exe?.browser_download_url),
